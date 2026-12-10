@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/bit-mesra-resume-template?ref=github)
 
-![BIT Mesra Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25961-fc07-77f9-a02e-5320389b1a39/1796801320186.webp)
+![BIT Mesra Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25961-fc07-77f9-a02e-5320389b1a39/1796801320186.webp)
 
 [Download the sample PDF](bit-mesra-resume-template.pdf)
 
